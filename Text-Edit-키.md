@@ -5,3 +5,12 @@
 * restart : 다시시작
 * continue : 이어하기
 * point : 연구포인트
+* howToUpgrade : (수업 레벨은 주말마다 연구포인트를 통해 올릴 수 있습니다)
+* setting : 설정
+* help : 도움말
+* schedule : 일정
+* ending1 : ???
+* ending2 : ???
+* ending3 : ???
+* ending4 : ???
+* ending5 : ???
