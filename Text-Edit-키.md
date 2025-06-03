@@ -12,7 +12,7 @@
 <details>
 <summary>엔딩 관련 (1회차 이상 클리어 후 열람 권장)</summary>
 
-* ending1 : 그렇게 우리 반 학생들은 
+* ending1 : 그렇게 우리 반 학생들은&nbsp;
 * ending2 : 수능을 끝으로 졸업과 함께 학교를 떠나갔다.
 * ending3 : 그리고 나는
 * ending4 : 다시 신입생들을 맞이하며 바쁜 학교생활 속에서
