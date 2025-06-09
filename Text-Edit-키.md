@@ -1,5 +1,5 @@
 참고 : Text Edit의 키는 원본 게임 코드와는 전혀 무관하며 TMK 개발자가 임의로 정한 값입니다. "▶ ~~~" 형태로 접힌 건 스포일러 방지를 위해 가린 값입니다. 
-키 뒤에 (RT)가 붙은 키는 [유니티 Rich Text 태그](https://docs.unity3d.com/kr/560/Manual/StyledText.html)를 이용해 서식을 적용할 수 있습니다.
+키 뒤에 (RT)가 붙은 키는 [유니티 Rich Text 태그](https://docs.unity3d.com/kr/560/Manual/StyledText.html)를 이용해 서식을 적용할 수 있습니다. (이때 키 입력 시 (RT) 부분은 입력하지 않습니다.)  
 (이 밑의 키들은 버전 3부터 사용 가능합니다.)
 * startAlarmMessage : ```* 플레이 중 비정상 종료 시 데이터가 소실될 수 있습니다. 수업/시험/이벤트가 모두 끝난 후 안전한 게임 종료 부탁드립니다.
 ** 백업 기능은 수동입니다. 기기변경 전 구글 로그인 후 <Backup 저장하기>를 눌러 백업파일을 만들어주세요.```
@@ -7,7 +7,7 @@
 * restart : 다시시작
 * forceReset : 강제재시작
 * continue : 이어하기
-* selectRestartGrade :
+* selectRestartGrade(RT) :
 ```
 몇 학년으로 시작할까요?
 <color=grey><size=25>2학년(전과목+200 스타팅), 3학년(전과목+450 스타팅)</size></color>
